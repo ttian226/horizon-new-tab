@@ -21,11 +21,11 @@
 </p>
 
 <p align="center">
-  <a href="https://horizon-tab.app/">Homepage</a> •
+  <a href="https://tab.horizon-lab.cc/">Homepage</a> •
   <a href="#installation">Installation</a> •
   <a href="#features">Features</a> •
   <a href="#development">Development</a> •
-  <a href="https://horizon-tab.app/privacy-policy">Privacy Policy</a>
+  <a href="https://tab.horizon-lab.cc/privacy-policy.html">Privacy Policy</a>
 </p>
 
 ---
@@ -109,7 +109,7 @@ horizon-new-tab/
 Horizon Tab respects your privacy:
 - No ads, no tracking
 - Data stored locally or in your Google account (optional)
-- See our [Privacy Policy](https://horizon-tab.app/privacy-policy)
+- See our [Privacy Policy](https://tab.horizon-lab.cc/privacy-policy.html)
 
 ## Acknowledgments
 
